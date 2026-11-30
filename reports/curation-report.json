@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-11-30T04:38:18.502476+00:00",
-  "execution_time_seconds": 54.58,
+  "generated_at": "2026-11-30T17:31:21.639398+00:00",
+  "execution_time_seconds": 54.36,
   "metrics": {
     "total_brands_processed": 81,
-    "channels_found": 35,
-    "channels_not_found": 46,
+    "channels_found": 39,
+    "channels_not_found": 42,
     "total_http_requests": 44,
-    "discarded_by_region": 21,
+    "discarded_by_region": 17,
     "discarded_by_duplicity": 0,
     "discarded_by_blocked_terms": 44
   },
@@ -25,7 +25,9 @@
     "Discovery Channel",
     "Discovery Science",
     "Discovery Turbo",
+    "Animal Planet",
     "History",
+    "National Geographic",
     "Discovery Kids",
     "Disney Channel",
     "Azteca 7",
@@ -43,8 +45,10 @@
     "Latina Televisión",
     "Panamericana Televisión",
     "América Televisión Perú",
+    "Chilevisión",
     "Mega Chile",
     "TVN Chile",
+    "Canal 13 Chile",
     "El Trece Argentina"
   ],
   "not_found_channels": [
@@ -145,15 +149,7 @@
       "reason": "No candidates matched name or aliases in IPTV-org"
     },
     {
-      "name": "Animal Planet",
-      "reason": "All matched candidates failed stream validation or were skipped"
-    },
-    {
       "name": "History 2",
-      "reason": "All matched candidates failed stream validation or were skipped"
-    },
-    {
-      "name": "National Geographic",
       "reason": "All matched candidates failed stream validation or were skipped"
     },
     {
@@ -203,14 +199,6 @@
     {
       "name": "Caracol Televisión",
       "reason": "Manual override failed: HTTP 404"
-    },
-    {
-      "name": "Chilevisión",
-      "reason": "All matched candidates failed stream validation or were skipped"
-    },
-    {
-      "name": "Canal 13 Chile",
-      "reason": "All matched candidates failed stream validation or were skipped"
     },
     {
       "name": "Telefe",
