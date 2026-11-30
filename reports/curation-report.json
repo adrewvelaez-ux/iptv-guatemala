@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-11-29T23:23:27.725770+00:00",
-  "execution_time_seconds": 53.22,
+  "generated_at": "2026-11-30T04:38:18.502476+00:00",
+  "execution_time_seconds": 54.58,
   "metrics": {
     "total_brands_processed": 81,
-    "channels_found": 38,
-    "channels_not_found": 43,
+    "channels_found": 35,
+    "channels_not_found": 46,
     "total_http_requests": 44,
-    "discarded_by_region": 18,
+    "discarded_by_region": 21,
     "discarded_by_duplicity": 0,
     "discarded_by_blocked_terms": 44
   },
@@ -25,9 +25,7 @@
     "Discovery Channel",
     "Discovery Science",
     "Discovery Turbo",
-    "Animal Planet",
     "History",
-    "National Geographic",
     "Discovery Kids",
     "Disney Channel",
     "Azteca 7",
@@ -35,6 +33,7 @@
     "Imagen Televisión",
     "Canal Once",
     "RCN Televisión",
+    "Canal 1 Colombia",
     "Señal Colombia",
     "Canal Capital",
     "Teleantioquia",
@@ -44,10 +43,8 @@
     "Latina Televisión",
     "Panamericana Televisión",
     "América Televisión Perú",
-    "Chilevisión",
     "Mega Chile",
     "TVN Chile",
-    "Canal 13 Chile",
     "El Trece Argentina"
   ],
   "not_found_channels": [
@@ -148,7 +145,15 @@
       "reason": "No candidates matched name or aliases in IPTV-org"
     },
     {
+      "name": "Animal Planet",
+      "reason": "All matched candidates failed stream validation or were skipped"
+    },
+    {
       "name": "History 2",
+      "reason": "All matched candidates failed stream validation or were skipped"
+    },
+    {
+      "name": "National Geographic",
       "reason": "All matched candidates failed stream validation or were skipped"
     },
     {
@@ -200,7 +205,11 @@
       "reason": "Manual override failed: HTTP 404"
     },
     {
-      "name": "Canal 1 Colombia",
+      "name": "Chilevisión",
+      "reason": "All matched candidates failed stream validation or were skipped"
+    },
+    {
+      "name": "Canal 13 Chile",
       "reason": "All matched candidates failed stream validation or were skipped"
     },
     {
