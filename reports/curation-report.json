@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-01T07:57:33.528414+00:00",
-  "execution_time_seconds": 44.37,
+  "generated_at": "2026-12-02T09:33:49.182329+00:00",
+  "execution_time_seconds": 64.64,
   "metrics": {
     "total_brands_processed": 81,
-    "channels_found": 34,
-    "channels_not_found": 47,
+    "channels_found": 38,
+    "channels_not_found": 43,
     "total_http_requests": 44,
-    "discarded_by_region": 21,
+    "discarded_by_region": 18,
     "discarded_by_duplicity": 0,
-    "discarded_by_blocked_terms": 44
+    "discarded_by_blocked_terms": 38
   },
   "selected_channels": [
     "AXN",
@@ -16,6 +16,7 @@
     "Space",
     "TNT",
     "Universal TV",
+    "A&E",
     "Lifetime",
     "Sony Channel",
     "Telemundo Internacional",
@@ -23,15 +24,16 @@
     "TeleSUR",
     "Discovery Channel",
     "Discovery Science",
-    "Discovery Turbo",
+    "Animal Planet",
     "History",
+    "National Geographic",
     "Discovery Kids",
     "Disney Channel",
     "Azteca 7",
     "ADN 40",
     "Imagen Televisión",
     "Canal Once",
-    "RCN Televisión",
+    "Canal 22 México",
     "Canal 1 Colombia",
     "Señal Colombia",
     "Canal Capital",
@@ -42,8 +44,10 @@
     "Latina Televisión",
     "Panamericana Televisión",
     "América Televisión Perú",
+    "Chilevisión",
     "Mega Chile",
     "TVN Chile",
+    "Canal 13 Chile",
     "El Trece Argentina"
   ],
   "not_found_channels": [
@@ -53,7 +57,7 @@
     },
     {
       "name": "Cinecanal",
-      "reason": "Manual override failed: HTTPConnectionPool(host='138.186.23.7', port=8082): Max retries exceeded with url: /CINECANAL/index."
+      "reason": "Manual override failed: Timeout"
     },
     {
       "name": "FX",
@@ -65,7 +69,7 @@
     },
     {
       "name": "Golden Edge",
-      "reason": "Manual override failed: HTTPConnectionPool(host='138.186.23.7', port=8082): Max retries exceeded with url: /GOLDENEDGE/index"
+      "reason": "Manual override failed: Timeout"
     },
     {
       "name": "Paramount Network",
@@ -86,10 +90,6 @@
     {
       "name": "Warner Channel",
       "reason": "All matched candidates failed stream validation or were skipped"
-    },
-    {
-      "name": "A&E",
-      "reason": "Manual override failed: HTTP 404"
     },
     {
       "name": "Comedy Central",
@@ -148,15 +148,11 @@
       "reason": "No candidates matched name or aliases in IPTV-org"
     },
     {
-      "name": "Animal Planet",
+      "name": "Discovery Turbo",
       "reason": "All matched candidates failed stream validation or were skipped"
     },
     {
       "name": "History 2",
-      "reason": "All matched candidates failed stream validation or were skipped"
-    },
-    {
-      "name": "National Geographic",
       "reason": "All matched candidates failed stream validation or were skipped"
     },
     {
@@ -177,11 +173,11 @@
     },
     {
       "name": "Nickelodeon",
-      "reason": "Manual override failed: HTTPConnectionPool(host='138.186.23.7', port=8082): Max retries exceeded with url: /NICK/index.m3u8 "
+      "reason": "Manual override failed: Timeout"
     },
     {
       "name": "Nick Jr.",
-      "reason": "Manual override failed: HTTPConnectionPool(host='138.186.23.7', port=8082): Max retries exceeded with url: /NICKJR/index.m3u"
+      "reason": "Manual override failed: Timeout"
     },
     {
       "name": "Azteca Uno",
@@ -196,10 +192,6 @@
       "reason": "No candidates matched name or aliases in IPTV-org"
     },
     {
-      "name": "Canal 22 México",
-      "reason": "All matched candidates failed stream validation or were skipped"
-    },
-    {
       "name": "Multimedios",
       "reason": "No candidates matched name or aliases in IPTV-org"
     },
@@ -208,11 +200,7 @@
       "reason": "Manual override failed: HTTP 404"
     },
     {
-      "name": "Chilevisión",
-      "reason": "All matched candidates failed stream validation or were skipped"
-    },
-    {
-      "name": "Canal 13 Chile",
+      "name": "RCN Televisión",
       "reason": "All matched candidates failed stream validation or were skipped"
     },
     {
